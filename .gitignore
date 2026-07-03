@@ -1,0 +1,4 @@
+*.exe
+*.o
+*.out
+_tmp_out.txt
